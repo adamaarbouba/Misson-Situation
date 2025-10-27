@@ -1,4 +1,4 @@
-# YouCode School - Classroom Void - Four card feature section
+# YouCode School - Classroom Codewave - Four card feature section
 
 ![Design preview for the Four card feature section coding challenge](./design/desktop-preview.jpg)
 
